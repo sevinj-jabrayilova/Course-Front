@@ -1,0 +1,18 @@
+export const ROUTES = {
+  home: '/',
+  login: '/giris',
+  register: '/qeydiyyat',
+  onboarding: '/onboarding',
+  panel: '/panel',
+  oyren: '/oyren',
+  topic: (slug: string) => `/oyren/${slug}`,
+  topicTest: (slug: string) => `/oyren/${slug}/test`,
+  mesq: '/mesq',
+  task: (taskId: string) => `/mesq/${taskId}`,
+  ozKod: '/oz-kod',
+  interview: '/interview',
+  interviewSession: (id: string) => `/interview/${id}`,
+  interviewReport: (id: string) => `/interview/${id}/hesabat`,
+  proqres: '/proqres',
+  ayarlar: '/ayarlar',
+} as const;
